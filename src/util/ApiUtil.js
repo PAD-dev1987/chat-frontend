@@ -1,25 +1,26 @@
 //const SIGNIN_SERVICE = "http://localhost:8081/api";
-const SIGNIN_SERVICE = "http://10.16.0.53/api";
+//const SIGNIN_SERVICE = "http://10.16.0.53/api";
+const SIGNIN_SERVICE = "/api";
 
 function resolveChatServiceBase() {
-  if (typeof window === "undefined") {
-    return "http://localhost:8080";
-  }
-  const host = window.location.hostname;
-  if (host === "localhost" || host === "127.0.0.1") {
-    return "http://localhost:8080";
-  }
+//  if (typeof window === "undefined") {
+//    return "http://localhost:8080";
+//  }
+//  const host = window.location.hostname;
+//  if (host === "localhost" || host === "127.0.0.1") {
+//    return "http://localhost:8080";
+//  }
   return "/chat";
 }
 
 function resolveChatWsBase() {
-  if (typeof window === "undefined") {
-    return "http://localhost:8080/ws";
-  }
-  const host = window.location.hostname;
-  if (host === "localhost" || host === "127.0.0.1") {
-    return "http://localhost:8080/ws";
-  }
+//  if (typeof window === "undefined") {
+//    return "http://localhost:8080/ws";
+//  }
+//  const host = window.location.hostname;
+//  if (host === "localhost" || host === "127.0.0.1") {
+//    return "http://localhost:8080/ws";
+//  }
   // Same origin via nginx /ws/ — no CORS, works with SockJS
   return "/ws";
 }
