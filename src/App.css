@@ -1,0 +1,20 @@
+@import "~antd/dist/antd.css";
+
+body {
+  background-color: #f8fafc;
+  margin: 0;
+}
+
+.App {
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.App:not(:has(.chat-page)) {
+  min-height: 100vh;
+  height: auto;
+  overflow: auto;
+}

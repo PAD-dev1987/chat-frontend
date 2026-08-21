@@ -1,0 +1,101 @@
+.profile-container {
+  max-width: 480px;
+  margin: 40px auto 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 0 16px 32px;
+}
+
+.profile-card .ant-card-body {
+  padding-bottom: 8px;
+}
+
+.open-chat-button {
+  width: 480px;
+  max-width: 100%;
+  background-color: #2c3e50 !important;
+  border-color: #2c3e50 !important;
+  font-weight: 600;
+}
+
+.user-avatar-circle {
+  width: 120px !important;
+  height: 120px !important;
+  cursor: pointer;
+}
+
+.ant-card-meta-avatar {
+  padding-right: 20px;
+}
+
+.ant-card-meta-title {
+  font-size: 22px !important;
+  white-space: normal !important;
+  margin-bottom: 0 !important;
+}
+
+.profile-meta-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+.profile-name {
+  font-size: 24px;
+  font-weight: 600;
+  color: rgba(0, 0, 0, 0.85);
+  line-height: 1.25;
+}
+
+.profile-login {
+  font-size: 15px;
+  font-weight: 500;
+  color: rgba(0, 0, 0, 0.55);
+  line-height: 1.2;
+}
+
+.profile-status-tag,
+.profile-blocked-tag {
+  margin: 2px 0 0;
+}
+
+.profile-details {
+  margin-top: 20px;
+}
+
+.profile-details .ant-descriptions-item-label {
+  width: 42%;
+  color: rgba(0, 0, 0, 0.55);
+  font-weight: 500;
+}
+
+.profile-details .ant-descriptions-item-content {
+  color: rgba(0, 0, 0, 0.85);
+  word-break: break-word;
+}
+
+.ant-card-meta-description {
+  font-size: 14px;
+}
+
+@media (max-width: 540px) {
+  .profile-container {
+    margin-top: 24px;
+  }
+
+  .user-avatar-circle {
+    width: 88px !important;
+    height: 88px !important;
+  }
+
+  .profile-name {
+    font-size: 20px;
+  }
+
+  .open-chat-button {
+    width: 100%;
+  }
+}
