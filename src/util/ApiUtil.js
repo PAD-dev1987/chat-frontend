@@ -1,6 +1,7 @@
 //const SIGNIN_SERVICE = "http://localhost:8081/api";
 //const SIGNIN_SERVICE = "http://10.16.0.53/api";
 const SIGNIN_SERVICE = "/api";
+const AUTH_CLIENT_ID = "chat";
 
 function resolveChatServiceBase() {
 //  if (typeof window === "undefined") {
@@ -136,6 +137,7 @@ function refreshAccessToken() {
     method: "GET",
     headers: {
       Authorization: "Bearer " + refresh,
+      "X-Client-Id": AUTH_CLIENT_ID,
     },
   })
     .then((response) =>
@@ -271,6 +273,10 @@ function buildHeaders(options) {
     }
   }
 
+  if (isAuthServiceUrl(options.url)) {
+    headers.append("X-Client-Id", AUTH_CLIENT_ID);
+  }
+
   return headers;
 }
 
@@ -354,6 +360,7 @@ export function refreshAuth(refreshToken) {
     method: "GET",
     headers: {
       Authorization: "Bearer " + refresh,
+      "X-Client-Id": AUTH_CLIENT_ID,
     },
   })
     .then(parseJsonResponse)
